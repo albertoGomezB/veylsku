@@ -1,0 +1,43 @@
+{
+  "syntheticExample": true,
+  "decision": "review_required",
+  "result": {
+    "baseline": 100,
+    "candidate": 97,
+    "removed": 3,
+    "added": 0,
+    "flagged": 1,
+    "removalBreached": false,
+    "review": true,
+    "rows": [
+      [
+        "",
+        "All baseline IDs missing for brand: Small",
+        "3",
+        "0",
+        "Review"
+      ],
+      [
+        "NW-001",
+        "Removed SKU",
+        "Present",
+        "Missing",
+        "Removal"
+      ],
+      [
+        "NW-002",
+        "Removed SKU",
+        "Present",
+        "Missing",
+        "Removal"
+      ],
+      [
+        "NW-003",
+        "Removed SKU",
+        "Present",
+        "Missing",
+        "Removal"
+      ]
+    ]
+  }
+}
