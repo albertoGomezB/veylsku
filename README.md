@@ -2,7 +2,13 @@
 
 A small catalog change can hide a whole brand disappearing. These synthetic CSV files make that case reproducible with the free [Veylsku browser review](https://veylsku.delightfulflamingo5.chatgpt.site/?utm_source=directory#workspace).
 
-## Reproduce the review
+## Try the example without downloads
+
+Open the [free browser demo](https://veylsku.delightfulflamingo5.chatgpt.site/?utm_source=directory) and click **Try this example**. It runs the synthetic comparison without an account, installation or files from your own catalog. Keep the 5% removal and 20% price thresholds to match the findings below.
+
+For a one-off comparison, the free browser review may be enough. The paid toolkit is intended for teams that need repeated local/CI runs and complete report files.
+
+## Reproduce from the files
 
 1. Download `baseline.csv`, `candidate.csv` and `profile.json` from this repository.
 2. Open the free browser review. Select the baseline and candidate files.
